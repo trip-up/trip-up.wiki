@@ -1,4 +1,4 @@
-
+```
  PASS  __test__/app.test.js
   app
     ✓  responds with 404 on an invalid route (29ms)
@@ -38,3 +38,4 @@ Tests:       22 passed, 22 total
 Snapshots:   0 total
 Time:        2.972s, estimated 3s
 Ran all test suites.
+```
