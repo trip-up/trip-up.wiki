@@ -13,7 +13,7 @@
 
 sequelize query for admins
 ```js
-{
+        {
           include: [
             {
               association: 'members',
@@ -29,16 +29,16 @@ sequelize query for admins
 ```
 sequelize query for users
 ```js
-{
+       {
           include: [
             {
               association: 'members',
-              attributes: { exclude: ['password'] },
+              attributes: ['id'],
               through: { attributes: [] }
             },
             {
               association: 'organizer',
-              attributes: { exclude: ['password'] }
+              attributes: ['name', 'phone', 'id']
             }
           ]
         }
