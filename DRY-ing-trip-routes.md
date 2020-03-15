@@ -1,5 +1,6 @@
 ## getAllTrips
 - Get Trips for Anonymous (no user account)
+  * _AllTripsForAnonymouse
 - Get Trips for valid users
   - Admin role users
     - All trips
