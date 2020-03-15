@@ -1,4 +1,4 @@
-```console
+```bash
  PASS  __test__/app.test.js
   app
     ✓  responds with 404 on an invalid route (29ms)
